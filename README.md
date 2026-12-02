@@ -56,12 +56,6 @@ LUFFY/
 
 ### 📝 Complete TODO List
 
-- [ ] **.github/scripts/update_todo_list.py:20** - List"
-- [ ] **.github/scripts/update_todo_list.py:22** - marker inside a Python comment, e.g.
-- [ ] **.github/scripts/update_todo_list.py:23** - text
-- [ ] **.github/scripts/update_todo_list.py:24** - (author): text
-- [ ] **.github/scripts/update_todo_list.py:25** - (author) text
-- [ ] **.github/scripts/update_todo_list.py:40** - " -> ignore empty entries.
 - [ ] **luffy/deepscaler/utils.py:45** - Add logging for API calls and errors
 - [ ] **luffy/deepscaler/utils.py:46** - Support batch processing for multiple prompts
 - [ ] **luffy/deepscaler/utils.py:47** - Add timeout configuration for API calls
